@@ -1,0 +1,263 @@
+osu file format v14
+
+[General]
+AudioFilename: audio.ogg
+AudioLeadIn: 0
+PreviewTime: 280
+Countdown: 0
+SampleSet: None
+StackLeniency: 0.7
+Mode: 3
+LetterboxInBreaks: 0
+SpecialStyle: 0
+WidescreenStoryboard: 1
+
+[Editor]
+Bookmarks: 8252,16252,24252,32280
+DistanceSpacing: 1.3
+BeatDivisor: 4
+GridSize: 32
+TimelineZoom: 0.9999999
+
+[Metadata]
+Title:Who might you be?
+TitleUnicode:Who might you be?
+Artist:Toby Fox
+ArtistUnicode:Toby Fox
+Creator:LunarSticks
+Version:Easy
+Source:DELTARUNE
+Tags:undertale chapter 5 festival day video game music vgm electronic instrumental original soundtrack ost kris susie ralsei aqua ターコイズ cyan flower patience radiation
+BeatmapID:5779344
+BeatmapSetID:2577837
+
+[Difficulty]
+HPDrainRate:6
+CircleSize:4
+OverallDifficulty:6
+ApproachRate:5
+SliderMultiplier:1.4
+SliderTickRate:1
+
+[Events]
+//Background and Video events
+0,0,"bg.jpg",0,0
+//Break Periods
+//Storyboard Layer 0 (Background)
+//Storyboard Layer 1 (Fail)
+//Storyboard Layer 2 (Pass)
+//Storyboard Layer 3 (Foreground)
+//Storyboard Layer 4 (Overlay)
+//Storyboard Sound Samples
+
+[TimingPoints]
+280,500,4,2,1,65,1,0
+
+
+[HitObjects]
+64,192,280,5,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,280,128,0,780:0:0:0:0:
+192,192,780,1,0,0:0:0:40:LR_Drum J PRF.wav
+448,192,1280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,1280,128,0,1780:0:0:0:0:
+320,192,1780,1,0,0:0:0:40:LR_Drum J PRF.wav
+192,192,2280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,2280,128,0,2780:0:0:0:0:
+64,192,2780,1,0,0:0:0:40:LR_Drum J PRF.wav
+320,192,3280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,3280,128,0,3780:0:0:0:0:
+448,192,3780,128,0,4280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,4280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,4280,128,0,4780:0:0:0:0:
+320,192,4780,1,0,0:0:0:40:LR_Drum J PRF.wav
+448,192,5280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,5280,128,0,5780:0:0:0:0:
+320,192,5780,1,0,0:0:0:40:LR_Drum J PRF.wav
+64,192,6280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,6280,1,0,0:0:0:0:
+448,192,6780,128,0,7280:0:0:0:40:LR_Drum J PRF.wav
+320,192,7280,128,0,7780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,7780,128,0,8280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,8280,5,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,8280,128,0,8780:0:0:0:0:
+192,192,8780,1,0,0:0:0:40:LR_Drum J PRF.wav
+320,192,9280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,9280,128,0,9780:0:0:0:0:
+448,192,9780,1,0,0:0:0:40:LR_Drum J PRF.wav
+192,192,10280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,10280,128,0,10780:0:0:0:0:
+64,192,10780,1,0,0:0:0:40:LR_Drum J PRF.wav
+448,192,11280,128,0,11780:0:0:0:0:
+192,192,11280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,11780,128,0,12280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,12280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,12280,128,0,12780:0:0:0:0:
+192,192,12780,1,0,0:0:0:40:LR_Drum J PRF.wav
+64,192,13280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,13280,128,0,13780:0:0:0:0:
+192,192,13780,1,0,0:0:0:40:LR_Drum J PRF.wav
+64,192,14280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,14280,1,0,0:0:0:0:
+448,192,14780,1,0,0:0:0:40:LR_Drum J PRF.wav
+320,192,15030,1,0,0:0:0:0:
+64,192,15280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,15280,1,0,0:0:0:0:
+448,192,15780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,15780,1,0,0:0:0:0:
+64,192,16280,128,0,16780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,16280,1,0,0:0:0:0:
+448,192,16780,1,0,0:0:0:40:Clap Drum.wav
+320,192,16780,1,0,0:0:0:0:
+64,192,17280,128,0,17780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,17280,1,0,0:0:0:0:
+448,192,17780,1,0,0:0:0:40:Clap Drum.wav
+320,192,17780,1,0,0:0:0:0:
+192,192,18280,128,0,18780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,18280,1,0,0:0:0:0:
+320,192,18780,1,0,0:0:0:40:LR_Chm Soft Whistle Echo.wav
+64,192,19280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,19280,1,0,0:0:0:0:
+192,192,19780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,19780,1,0,0:0:0:0:
+320,192,20280,128,0,20780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,20280,1,0,0:0:0:0:
+448,192,20780,128,0,21280:0:0:0:40:LR_Drum J PRF.wav
+192,192,21280,128,0,21780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,21780,128,0,22280:0:0:0:40:LR_Drum J PRF.wav
+448,192,22280,128,0,23280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,22280,1,0,0:0:0:0:
+192,192,23280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,23280,1,0,0:0:0:0:
+192,192,23780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,23780,1,0,0:0:0:0:
+448,192,24280,128,0,24780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,24280,1,0,0:0:0:0:
+64,192,24780,1,0,0:0:0:40:Clap Drum.wav
+192,192,24780,1,0,0:0:0:0:
+448,192,25280,128,0,25780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,25280,1,0,0:0:0:0:
+64,192,25780,1,0,0:0:0:40:Clap Drum.wav
+192,192,25780,1,0,0:0:0:0:
+320,192,26280,128,0,26780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,26280,1,0,0:0:0:0:
+192,192,26780,1,0,0:0:0:40:LR_Chm Soft Whistle Echo.wav
+448,192,27280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,27280,1,0,0:0:0:0:
+320,192,27780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,27780,1,0,0:0:0:0:
+192,192,28280,128,0,28780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,28280,1,0,0:0:0:0:
+64,192,28780,128,0,29280:0:0:0:40:LR_Drum J PRF.wav
+320,192,29280,128,0,29780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,29780,128,0,30280:0:0:0:40:LR_Drum J PRF.wav
+64,192,30280,128,0,31280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,30280,1,0,0:0:0:0:
+320,192,31280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,31280,1,0,0:0:0:0:
+192,192,31530,1,0,0:0:0:40:Clap Drum.wav
+64,192,31780,1,0,0:0:0:40:Clap Drum.wav
+448,192,31780,1,0,0:0:0:0:
+320,192,32280,5,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,32280,1,0,0:0:0:0:
+64,192,32780,128,0,33280:0:0:0:40:LR_Drum J PRF.wav
+448,192,33280,1,0,0:0:0:0:
+320,192,33280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,33780,128,0,34280:0:0:0:40:LR_Drum J PRF.wav
+192,192,34280,1,0,0:0:0:0:
+64,192,34280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,34780,128,0,35280:0:0:0:40:LR_Drum J PRF.wav
+448,192,35280,1,0,0:0:0:0:
+320,192,35280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,35780,1,0,0:0:0:0:
+192,192,35780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,36280,1,0,0:0:0:0:
+192,192,36280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,36780,128,0,37280:0:0:0:40:LR_Drum J PRF.wav
+448,192,37280,1,0,0:0:0:0:
+320,192,37280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,37780,128,0,38280:0:0:0:40:LR_Drum J PRF.wav
+64,192,38280,1,0,0:0:0:0:
+192,192,38280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,38780,128,0,39280:0:0:0:40:LR_Drum J PRF.wav
+192,192,39280,128,0,39780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,39780,128,0,40280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,40280,5,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,40280,1,0,0:0:0:0:
+192,192,40780,128,0,41280:0:0:0:40:LR_Drum J PRF.wav
+448,192,41280,1,0,0:0:0:0:
+320,192,41280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,41780,128,0,42280:0:0:0:40:LR_Drum J PRF.wav
+192,192,42280,1,0,0:0:0:0:
+64,192,42280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,42780,128,0,43280:0:0:0:40:LR_Drum J PRF.wav
+448,192,43280,1,0,0:0:0:0:
+320,192,43280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,43780,1,0,0:0:0:0:
+320,192,43780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,44280,1,0,0:0:0:0:
+192,192,44280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,44780,128,0,45280:0:0:0:40:LR_Drum J PRF.wav
+448,192,45280,1,0,0:0:0:0:
+320,192,45280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,45780,128,0,46280:0:0:0:40:LR_Drum J PRF.wav
+448,192,46280,1,0,0:0:0:0:
+320,192,46280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,46780,1,0,0:0:0:40:LR_Drum J PRF.wav
+192,192,47030,1,0,0:0:0:0:
+320,192,47280,1,0,0:0:0:0:
+448,192,47280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,47780,1,0,0:0:0:0:
+64,192,47780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,48280,1,0,0:0:0:0:
+448,192,48280,128,0,48780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,48780,1,0,0:0:0:40:Clap Drum.wav
+64,192,48780,1,0,0:0:0:0:
+320,192,49280,1,0,0:0:0:0:
+448,192,49280,128,0,49780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,49780,1,0,0:0:0:40:Clap Drum.wav
+64,192,49780,1,0,0:0:0:0:
+448,192,50280,1,0,0:0:0:0:
+320,192,50280,128,0,50780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,50780,1,0,0:0:0:40:LR_Chm Soft Whistle Echo.wav
+64,192,51280,1,0,0:0:0:0:
+448,192,51280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,51780,1,0,0:0:0:0:
+448,192,51780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,52280,128,0,52780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,52280,1,0,0:0:0:0:
+192,192,52780,128,0,53280:0:0:0:40:LR_Drum J PRF.wav
+320,192,53280,128,0,53780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,53780,128,0,54280:0:0:0:40:LR_Drum J PRF.wav
+64,192,54280,128,0,55280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,54280,1,0,0:0:0:0:
+448,192,55280,1,0,0:0:0:0:
+320,192,55280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,55780,1,0,0:0:0:0:
+320,192,55780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,56280,1,0,0:0:0:0:
+64,192,56280,128,0,56780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,56780,1,0,0:0:0:40:Clap Drum.wav
+320,192,56780,1,0,0:0:0:0:
+192,192,57280,1,0,0:0:0:0:
+64,192,57280,128,0,57780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,57780,1,0,0:0:0:40:Clap Drum.wav
+448,192,57780,1,0,0:0:0:0:
+64,192,58280,1,0,0:0:0:0:
+192,192,58280,128,0,58780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,58780,1,0,0:0:0:40:LR_Chm Soft Whistle Echo.wav
+448,192,59280,1,0,0:0:0:0:
+64,192,59280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,59780,1,0,0:0:0:0:
+64,192,59780,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+448,192,60280,128,0,60780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+192,192,60280,1,0,0:0:0:0:
+320,192,60780,128,0,61280:0:0:0:40:LR_Drum J PRF.wav
+192,192,61280,128,0,61780:0:0:0:70:LR_Drum J Hit Med Bass.wav
+64,192,61780,128,0,62280:0:0:0:40:LR_Drum J PRF.wav
+448,192,62280,128,0,63280:0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,62280,1,0,0:0:0:0:
+64,192,63280,1,0,0:0:0:0:
+192,192,63280,1,0,0:0:0:70:LR_Drum J Hit Med Bass.wav
+320,192,63530,1,0,0:0:0:40:Clap Drum.wav
+64,192,63780,1,0,0:0:0:0:
+448,192,63780,1,0,0:0:0:40:Clap Drum.wav
