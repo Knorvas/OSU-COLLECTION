@@ -1,0 +1,75 @@
+osu file format v14
+
+[General]
+AudioFilename: audio.mp3
+AudioLeadIn: 0
+PreviewTime: 27
+Countdown: 0
+SampleSet: Normal
+StackLeniency: 0.7
+Mode: 3
+LetterboxInBreaks: 0
+SpecialStyle: 0
+WidescreenStoryboard: 1
+
+[Editor]
+DistanceSpacing: 1.2
+BeatDivisor: 2
+GridSize: 4
+TimelineZoom: 1
+
+[Metadata]
+Title:Mario Death Sound Effect
+TitleUnicode:Mario Death Sound Effect
+Artist:Super Mario
+ArtistUnicode:Super Mario
+Creator:P e n g k i
+Version:Normal
+Source:
+Tags:fengky232
+BeatmapID:2826966
+BeatmapSetID:1366931
+
+[Difficulty]
+HPDrainRate:9.5
+CircleSize:4
+OverallDifficulty:8.5
+ApproachRate:5
+SliderMultiplier:1.4
+SliderTickRate:1
+
+[Events]
+//Background and Video events
+0,0,"super-mario-3-all-death-run-laser-time-1024x576.jpg",0,0
+//Break Periods
+//Storyboard Layer 0 (Background)
+//Storyboard Layer 1 (Fail)
+//Storyboard Layer 2 (Pass)
+//Storyboard Layer 3 (Foreground)
+//Storyboard Layer 4 (Overlay)
+//Storyboard Sound Samples
+
+[TimingPoints]
+0,441.176470588235,4,1,0,0,1,0
+
+
+[HitObjects]
+448,192,0,5,0,0:0:0:0:
+320,192,54,1,0,0:0:0:0:
+192,192,110,1,0,0:0:0:0:
+64,192,165,1,0,0:0:0:0:
+64,192,661,1,0,0:0:0:0:
+448,192,661,1,0,0:0:0:0:
+192,192,772,128,0,1102:0:0:0:0:
+448,192,1102,1,0,0:0:0:0:
+320,192,1102,1,0,0:0:0:0:
+64,192,1213,128,0,1433:0:0:0:0:
+320,192,1433,128,0,1654:0:0:0:0:
+192,192,1654,128,0,1874:0:0:0:0:
+448,192,1874,1,0,0:0:0:0:
+64,192,1874,1,0,0:0:0:0:
+320,192,1985,128,0,2316:0:0:0:0:
+192,192,2316,1,0,0:0:0:0:
+64,192,2316,1,0,0:0:0:0:
+320,192,2426,1,0,0:0:0:0:
+448,192,2426,1,0,0:0:0:0:
