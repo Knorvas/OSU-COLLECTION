@@ -12,7 +12,8 @@ Start:
     * Mac: /Applications/osu!.app/Contents/Resources/drive_c/osu! (Might be somewhere else)
     * Linux: ~/.local/share/osu (Probably here)
     
-Now you have two optoins, the boring way, and the cool way.
+Now you have two options, the boring way, and the cool way.
+
 Boring way:
 * On the main github repo page, click the green 'Code' button followed 'Download ZIP'.
 * Extract the contents of that .zip (Songs and Skins folder) and paste it into your OSU folder.
