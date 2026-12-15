@@ -1,0 +1,314 @@
+This is the credits (and licenses) of the skin - Night05 - (v1.1) by Corne2Plum3 (https://osu.ppy.sh/users/15646039).
+
+SUMMARY:
+  1. General
+  2. Sources
+  3. Fonts
+  4. Images
+  5. Sounds
+
+
+1. GENERAL
+There is the list of all external assets (with their licenses) used on this skin.
+If an element doesn't appears in the list, that means I (Corne2Plum3) fully made the elements (see SOURCES section for more details).
+
+Skin license:
+- You are free to use the elements of this skin for osu! or osu! related content. You may use them even if you release it as 'your' skin. If you mention me it's nice :)
+- For other usages, take care of the list below (see SOURCES section), so you will not have problems.
+
+2. SOURCES:
+This is the list of the websites where the assets are from. Each source have their have own licenses.
+
+* E.CS skin (r20200326) by justanewbie1 (osu!skin):
+  - Url: https://osu.ppy.sh/community/forums/topics/864394
+  - License: "Feel free to use this skin parts and mix them for yourself." + explicit autorization from the creator to use the elements for skinning contests. More details on the skin thread.
+
+* Freesound:
+  - Url: https://freesound.org/
+  - License: Creative Commons 0: http://creativecommons.org/publicdomain/zero/1.0/
+
+* Flaticon:
+  - Url: https://www.flaticon.com
+  - License (if the creator is Freepik): https://www.freepikcompany.com/legal?&_ga=2.31903293.266644097.1616340929-84562638.1608639336#nav-freepik
+  - License (for other creators from Flaticon): https://www.freepikcompany.com/legal?&_ga=2.37573862.755329899.1617736215-207188034.1617141344#nav-flaticon
+
+* osu! website (featurist artist content):
+  - Url: https://osu.ppy.sh/beatmaps/artists
+  - mp3 files are from the osu! website. Officialy allowed for osu! and osu! related content.
+
+* Pixabay:
+  - Url:  https://pixabay.com
+  - License: Pixabay license: https://pixabay.com/fr/service/license/
+
+* Others:
+  If an element isn't in the section IMAGES or SOUNDS, that means:
+  - It's a empty image/sound.
+  - The skin creator (Corne2Plum3) made it. In this case, you are free to use them in your skins, even if you release it as 'your' skin. If you mention me it's nice :)
+
+
+3. FONTS:
+This section includes licenses of fonts used in the skin.
+The font used in the whole skin is 'Fira Sans', except default-{n}.png, where the 2 others font are used.
+
+* Fira Sans (skin's main font):
+  - Author: The Mozilla Foundation and Telefonica S.A. (Copyright (c) 2012-2015)
+  - License: SIL Open Font License (OFL) v1.1: http://scripts.sil.org/OFL
+
+* Courier Prime Sans (default numbers 1):
+  - Author: by Alan Dague-Greene for John August and Quote-Unquote Apps
+  - License: SIL Open Font License (OFL) v1.1: http://scripts.sil.org/OFL
+
+* National Park (default numbers 2):
+  - Author: by Design-Outside-Studio
+  - License: SIL Open Font License (OFL) v1.1: http://scripts.sil.org/OFL
+
+
+4. IMAGES:
+This section includes sources of images used in the skin. Note: some elements are modified.
+
+* fail-background.png:
+  - Background image by Pexels from Pixabay: https://pixabay.com/fr/photos/l-astronomie-cosmos-sombre-1868560/
+
+* fruit-apple.png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/apple_681042?related_id=681042&origin=pack
+
+* fruit-banana.png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/banana_681027?related_id=681027&origin=pack
+
+* fruit-grapes.png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/grapes_681043?related_id=681043&origin=pack
+
+* fruit-orange.png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/orange_681023?related_id=681023&origin=pack
+
+* fruit-pear.png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/pear_681064?related_id=681064&origin=pack
+
+* inputoverlay-background.png:
+  - Background image by StockSnap from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-galaxie-ciel-nuit-soir%C3%A9e-2616989/
+
+* mania-stage-{left/right}.png:
+  - Background at the bottom by Free-Photos from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-constellation-ciel-1245902/ 
+
+* menu-background.jpg:
+  - Background image by Pexels from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-voie-lact%C3%A9e-nuit-ciel-1869692/
+
+* menu-button-background.png:
+  - Background image by StockSnap from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-galaxie-espace-univers-2616537/
+
+* mode-fruits-med.png:
+  - Background image by FelixMittermeier from Pixabay: https://pixabay.com/fr/photos/photographie-de-nuit-lampe-de-poche-2183637/
+
+* mode-{fruits/mania/osu/taiko}-small.png:
+  - Background image 1 by FelixMittermeier from Pixabay: https://pixabay.com/fr/photos/photographie-de-nuit-lampe-de-poche-2183637/
+  - Background image 2 by Free-Photos from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-constellation-ciel-1245902/
+
+* pause-overlay.png:
+  - Background image by StockSnap from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-galaxie-espace-univers-2616537/
+  
+* play-skip-{0-179}.png:
+  - Background image by Free-Photos from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-galaxie-nuit-ciel-984050/
+
+* ranking-panel.png:
+  - Background image (top part) by Free-Photos from Pixabay: https://pixabay.com/fr/photos/purple-ciel-cr%C3%A9puscule-690724/
+  - Background image (bottom part) by dawnydawny from Pixabay: https://pixabay.com/fr/illustrations/lune-clair-de-lune-nuit-ciel-2372573/
+  - Trophy icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/trophy_263056?term=trophy&page=1&position=21&page=1&position=21&related_id=263056&origin=search
+
+* ranking-winner.png:
+  - Background image by StockSnap from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-galaxie-ciel-nuit-soir%C3%A9e-2616989/
+
+* section{fail/pass}.png:
+  - Background image by theartofsounds2001 from Pixabay: https://pixabay.com/fr/photos/ciel-%C3%A9toil%C3%A9-voie-lact%C3%A9e-galaxie-2051448/
+
+* selection-mod-autoplay.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/settings_2099058?term=engrenage&page=1&position=18&page=1&position=18&related_id=2099058&origin=search
+
+* selection-mod-cinema.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/movie_4291571?term=cinema&page=1&position=53&page=1&position=53&related_id=4291571&origin=search
+
+* selection-mod-doubletime.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/clock_1584892?term=fast%20time&page=1&position=1&page=1&position=1&related_id=1584892&origin=search
+
+* selection-mod-easy.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/candy_2971530?term=candy&page=1&position=13&page=1&position=13&related_id=2971530&origin=search
+
+* selection-mod-fadein.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Gregor Cresnar from Flaticon: https://www.flaticon.com/free-icon/hide_215488?term=hidden&page=1&position=5&page=1&position=5&related_id=215488&origin=search
+
+* selection-mod-flashlight.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/flashlight_533873?term=flashlight&page=1&position=48&page=1&position=48&related_id=533873&origin=search
+
+* selection-mod-halftime.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/hourglass_1067582?term=hourglass&page=1&position=31&page=1&position=31&related_id=1067582&origin=search
+
+* selection-mod-hardrock.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/rock_3011308?term=rock&page=1&position=41&page=1&position=41&related_id=3011308&origin=search
+  
+* selection-mod-hidden.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Becris from Flaticon: https://www.flaticon.com/free-icon/private_876769?term=hide&page=1&position=5&page=1&position=5&related_id=876769&origin=search
+ 
+* selection-mod-key{1-9}.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  
+* selection-mod-keycoop.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Becris from Flaticon: https://www.flaticon.com/free-icon/users_860800?term=persons&page=1&position=48&page=1&position=48&related_id=860800&origin=search
+
+* selection-mod-mirror.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by catkuro from Flaticon: https://www.flaticon.com/free-icon/mirror_1188708?term=mirror&page=1&position=1&page=1&position=1&related_id=1188708&origin=search
+ 
+* selection-mod-nightcore.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/headset_953821?term=headset&page=1&position=15&page=1&position=15&related_id=953821&origin=search
+
+* selection-mod-nofail.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/life-saver_3450612?term=buoy&page=1&position=1&page=1&position=1&related_id=3450612&origin=search
+
+* selection-mod-perfect.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+
+* selection-mod-random.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Pixel perfect from Flaticon: https://www.flaticon.com/free-icon/dice_633621?term=dice&page=1&position=4&page=1&position=4&related_id=633621&origin=search
+
+* selection-mod-relax.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Smashicons from Flaticon: https://www.flaticon.com/free-icon/cocktail_259953?term=drink&page=2&position=72&page=2&position=72&related_id=259953&origin=search
+
+* selection-mod-relax2.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/plane_905523?term=plane&page=1&position=19&page=1&position=19&related_id=905523&origin=search
+
+* selection-mod-scorev2.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+
+* selection-mod-spunout.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Those Icons from Flaticon: https://www.flaticon.com/free-icon/spinner_638691?term=spinner&page=1&position=6&page=1&position=6&related_id=638691&origin=search 
+
+* selection-mod-suddendeath.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/bomb_750938?term=bomb&page=1&position=2&page=1&position=2&related_id=750938&origin=search
+
+* selection-mod-target.png:
+  - Background by Ioannis Ioannidis from Pixabay: https://pixabay.com/fr/photos/voie-lact%C3%A9e-ciel-%C3%A9toiles-cosmos-4526277/
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/goal_1694262?term=target&page=1&position=4&page=1&position=4&related_id=1694262&origin=search
+
+* selection-mode.png:
+  - Background (left) by Free-Photos from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-constellation-ciel-1245902/
+  - Background (right) by FelixMittermeier from Pixabay: https://pixabay.com/fr/photos/photographie-de-nuit-lampe-de-poche-2183637/ 
+
+* selection-random[-over].png:
+  - Icon by Dave Gandy from Flaticon: https://www.flaticon.com/free-icon/couple-of-arrows-changing-places_25344?term=random&page=1&position=37&page=1&position=37&related_id=25344&origin=search
+
+* selection-options[-over].png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/settings_130919
+
+* spinner-rpm.png:
+  - Icon by Freepik from Flaticon: https://www.flaticon.com/free-icon/reload_25051
+
+* spinner-warning.png
+  - Icon by Chanut from Flaticon: https://www.flaticon.com/free-icon/sync_151956?term=sync&page=1&position=1&page=1&position=1&related_id=151956&origin=search
+
+* taiko-slider[-fail].png:
+  - Background image by Pexels from Pixabay: https://pixabay.com/fr/photos/%C3%A9toiles-voie-lact%C3%A9e-nuit-ciel-1869692/
+
+  
+5. SOUNDS
+This section includes credits for all sounds from the skin.
+
+* applause.mp3:
+  - Song: Quaoar by Camellia (just the 30 lasts seconds): https://osu.ppy.sh/beatmaps/artists/31
+  - mp3 file from the osu! website (featured artist page).
+
+* check-off.wav:
+  - Sound by bay_area_bob from Freesound (edited): https://freesound.org/s/542023
+
+* check-on.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/542023
+
+* click-short.wav:
+  - Sound by wobesound from Freesound: https://freesound.org/people/wobesound/sounds/488381/
+
+* click-short-confirm.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541987/
+
+* combobreak.wav:
+  - Sound from the E.CS Skin (r20200326) by justanewbie1: https://osu.ppy.sh/community/forums/topics/864394
+
+* count.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541987/
+
+* {drum/normal/soft}-hitclap.wav:
+  - Sound by Veiler from Freesound: https://freesound.org/s/264601/
+
+* {drum/normal/soft}-hitfinish.wav:
+  - Sound by Veiler from Freesound: https://freesound.org/s/209907/
+
+* {drum/normal/soft}-hitnormal.wav:
+  - Sound from E.CS Skin (r20200326) by justanewbie1 (edited): https://osu.ppy.sh/community/forums/topics/864394
+
+* failsound.mp3:
+  - Song: The Sad Piano by Dasgoat from Freesound: https://freesound.org/people/Dasgoat/sounds/330599/
+
+* heartbeat.wav:
+  - Sound by Veiler from Freesound: https://freesound.org/s/543500/
+
+* match-confirm.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541982
+
+* match-join.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541991
+
+* match-leave.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541993
+
+* match-notready.wav:
+  - Sound by bay_area_bob from Freesound (edited): https://freesound.org/s/542023
+
+* match-ready.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/542023
+
+* match-start.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541981
+
+* menuback.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/542044
+
+* menuclick.wav:
+  - Sound by wobesound from Freesound: https://freesound.org/people/wobesound/sounds/488381/
+
+* menuhit.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/542044
+
+* pause-{back/continue/retry}.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/542044
+
+* pause-hover.wav:
+  - Sound by wobesound from Freesound: https://freesound.org/people/wobesound/sounds/488381/
+
+* sectionfail.wav:
+  - Sound by themusicalnomad from Freesound: https://freesound.org/people/themusicalnomad/sounds/253886/
+
+* sectionpass.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/542009
+
+* select-difficulty.wav:
+  - Sound by wobesound from Freesound: https://freesound.org/people/wobesound/sounds/488381/
+
+* select-expand.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541987/
+
+* spinnerbonus.wav:
+  - Sound by bay_area_bob from Freesound: https://freesound.org/s/541991

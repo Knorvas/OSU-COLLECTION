@@ -1,0 +1,8 @@
+This is here you can download the skin and some options to customize it. You can also find the files to change the screen ratio.
+
+url: https://drive.google.com/drive/folders/1oypZcJdsVI5fLzgyNnkocpJl8MAxSyd4?usp=sharing
+
+How to use an extra:
+1. Choose an element you want to custom.
+2. Choose the version (skip this step for screens ratios)
+3. Copy all files and put them into the skin folder.
