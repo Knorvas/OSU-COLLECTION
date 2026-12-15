@@ -1,9 +1,9 @@
 # A skin and song collection for OSU!
-IMPORTANT (1): This is for OSU stable and not lazer, it requires extra steps to install it and since I don't use it I won't be the one to tell you what those steps are.
+IMPORTANT (1): This is for OSU stable and not lazer, it requires extra steps to install and since I don't use it, I won't be the one to tell you what those steps are.
 
-IMPORTANT (2): This is just a collection of OSU skins and maps, not necessarly made by us.
+IMPORTANT (2): This is just a collection of OSU skins and maps, not necessarily made by us.
 
-This is a collection of songs and skins put together by the collaberators of this repo. It was made to ONLY be shaired between friends but if you don't know us, hi, your welcome to use/clone this repo and use it however you want. This collection includes both normal beatmaps and mania beatmaps (mainly mania maps). If you where looking for taiko or catch maps, you've come to the wrong place.
+This is a collection of songs and skins put together by the collaborators of this repo. It was made to ONLY be shared between friends but if you don't know us, hi, your welcome to use/clone this repo and use it however you want. This collection includes both normal beatmaps and mania beatmaps (mainly mania maps). If you where looking for taiko or catch maps, you've come to the wrong place.
 
 ## How to install:
 Start:
